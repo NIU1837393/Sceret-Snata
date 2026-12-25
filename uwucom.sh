@@ -8,75 +8,94 @@ error() {
 	echo "ERROR: $1"
 }
 
-                        # trap 'error "compilation errors!"' ERR
+trap 'error "compilation errors!"' ERR
 
 if [ $ext != "uwu" ]; then
 error "file extension MUST be '.uwu'"
 
 else
-echo "#!/bin/python3\nimport random\nimport time" >> final.py
+echo -e "#!/bin/python3\nimport random\nimport time" >> final.py
 
-cat $1 > tmp.txt
 indent=0
-nlin=$(wc -l < tmp.txt)
+nlin=$(wc -l < $1)
 
 for i in $(seq $nlin)
 do
-	ncoli=$(grep -o " " $i | wc -l) +1
+	
 	line=$(head -$i $1 | tail -1)
+	ncoli=$(($(echo "$line" | grep -o " " | wc -l) +1))
 
 	for j in $(seq $ncoli)
 	do
+		
+
+		word=$(echo "$line" | cut -d ' ' -f $j)
+
+		if [[ $word == 'haiii' ]]; then
+			indent=$((indent + 1))
+			break
+
+		elif [[ $word == ':3' ]]; then
+			indent=$((indent - 1))
+			break
+		fi
+
+
 		for k in $(seq $indent)
 		do
-		echo "    " >> final.py
+			echo -n "    " >> final.py
 		done
+		# echo -n "$indent" >> final.py
 
-		word=$(cut -d " " -f $j $line)
-		if [ $word == 'skibidi' ]; then
+
+		if [[ $word == 'skibidi' ]]; then
 			inputname=${line#skibidi }
-
 			echo "$inputname = input()" >> final.py
 			break
-		else if [ $word == 'toilet' ]; then
-			thingtoprint=${line#toilet }
 
+		elif [[ $word == 'toilet' ]]; then
+			thingtoprint=${line#toilet }
 			echo "print($thingtoprint)" >> final.py
 			break
-		else if [ $word == 'miku' ]; then
-			condition=${line#miku }
 
+		elif [[ $word == 'zzz' ]]; then
+			snoring=${line#zzz }
+			snores=$(grep -o '$mi' <<< "$snoring" | wc -l)
+			echo "time.sleep(0.2 * $snores)" >> final.py
+			break
+
+		elif [[ $word == 'miku' ]]; then
+			condition=${line#miku }
 			echo "if ($condition):" >> final.py
 			break
-		else if [ $word == 'hatsunemiku' ]; then
-			condition=${line#hatsunemiku }
 
+		elif [[ $word == 'hatsunemiku' ]]; then
+			condition=${line#hatsunemiku }
 			echo "elif ($condition):" >> final.py
 			break
-		else if [ $word == 'hatsune' ]; then
+
+		elif [[ $word == 'hatsune' ]]; then
 			echo "else:" >> final.py
 			break
-		else if [ $word == 'gumi' ]; then
+
+		elif [[ $word == 'gumi' ]]; then
 			condition=${line#gumi }
 			echo "while ($condition):" >> final.py
 			break
 
-		else if [ $word == 'haiii']; then
-			indent+=1
-		else if [ $word == ':3']; then
-			indent-=1
 		else 
 			echo "$word" >> final.py
-		fi
 
+		fi
 	done
-	
 done
 
-cat final.py
-./final.py
 
-rm tmp.txt
+# cat final.py 		# debug
+echo "--- $1 ---"
+python3 final.py
+
 rm final.py
-
 fi
+
+# special thanks to: kely :P

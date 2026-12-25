@@ -1,7 +1,8 @@
-haiii                # begin DONE
-:3                   # end DONE
-skibidi []	     # input DONE
-toilet []            # output DONE
+haiii                # begin 
+:3                   # end 
+skibidi []	     # input
+toilet []            # output 
+mimi...mimimi	     # sleep ('mi' times * 0.2) seconds
 miku []              # if
 hatsunemiku []       # elif
 hatsune              # else
