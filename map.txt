@@ -1,0 +1,9 @@
+haiii                # begin DONE
+:3                   # end DONE
+skibidi []	     # input DONE
+toilet []            # output DONE
+miku []              # if
+hatsunemiku []       # elif
+hatsune              # else
+gumi []              # while 
+
