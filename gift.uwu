@@ -1,0 +1,267 @@
+toilet "what is thy name?"
+skibidi namei
+miku namei.upper()=="STELIOS"
+toilet "HAII STELIOS POOKIE (masculine)"
+zzz mimimimimimi
+zzz mimimimimi
+zzz mimimimi
+toilet "wait..."
+zzz mimimimimi
+zzz mimimimi
+toilet "how can i know that YOU are the real stelios??"
+zzz mimimimimi
+zzz mimimimi
+zzz mimimi
+
+toilet "okay i figured it out"
+zzz mimimimimimimi
+toilet "answer me these FIVE questions"
+zzz mimimimimi
+toilet "and i will let you access The Vault."
+zzz mimimimimi
+zzz mimimimimimimimi
+toilet "i will let you try only THRICE"
+zzz mimimimimi
+zzz mimimimimi
+toilet "BUT if you dont answer one correctly,"
+zzz mimimimimi
+zzz mimimimimi
+toilet "i wont let you move on to the others, and you will lose a chance"
+
+zzz mimimimimimi
+zzz mimimimimi
+zzz mimimimi
+toilet "so be careful with what you say..."
+zzz mimimimimimimi
+zzz mimimi
+toilet "are you ready? (yes/no)"
+skibidi readyi
+gumi readyi!="yes"
+toilet "take your time... (press enter when youre done tho :P)"
+aux=""
+skibidi aux
+toilet "holichis uwu, back so soon? ready yet, *totally real stelios*?"
+skibidi readyi
+:3
+toilet "thats what i wanted to hear!"
+zzz mimimimimi
+toilet "lets bring on those questions, shall we?"
+zzz mimimimimi
+toilet "(remember, you got THREE chances.)"
+zzz mimimimimi
+zzz mimimimimi
+
+chance=5
+q1viewed=False
+q2viewed=False
+q3viewed=False
+q4viewed=False
+q5viewed=False
+won=False
+
+gumi chance!=0 or won
+toilet " << TEST TIME!!!!!!!! >>"
+zzz mimimimimi
+toilet "[Chances left:", chance,"]"
+zzz mimimimimi
+zzz mimimimimi
+
+miku not q1viewed
+toilet "STELIOS... youve come really far"
+zzz mimimimimi
+toilet "but do YOU remember where you came from..?"
+zzz mimimimimi
+zzz mimimimimi
+q1viewed=True
+:3
+
+miku not q2viewed
+toilet "what was the username you used back when you entered this server?"
+skibidi usernamei 
+miku usernamei=='mihalispsarakis' or usernamei=='mihalis psarakis'
+zzz mimimimimi
+toilet "CORRECT!! now onto question number 2..."
+
+toilet "IF you remember your old username,"
+zzz mimimimimi
+toilet "then you would ALSO remember your own password, wouldnt you?"
+zzz mimimimimi
+zzz mimimimimi
+q2viewed=True
+:3
+
+miku not q3viewed
+toilet "what is your account password?"
+skibidi passwordi
+miku passwordi == 'sigmamegpoid2009'
+toilet "CORRECT!! you really know *yourself* well, dont you?"
+zzz mimimimimi
+toilet "onto question number 3!"
+
+toilet "youve been pretty active in one particular server, have you not?"
+zzz mimimimimi
+zzz mimimimimi
+toilet "whats it called, 'pipi hangout'?"
+zzz mimimimimi
+zzz mimimimimi
+q3viewed=True
+:3
+
+miku not q4viewed
+toilet "when did you join this server?"
+skibidi joindatei
+miku joindatei == '04062026'
+toilet "CORRECT!! damn thats long ago!"
+zzz mimimimimi
+toilet "onto our penultimate question!"
+
+toilet "in this weirdly named server, you sent over three thousand messages"
+zzz mimimimimi
+zzz mimimimimi
+toilet "how does that make you feel? think about the servers man!"
+zzz mimimimimi
+zzz mimimimimi
+toilet "speaking about messages:"
+zzz mimimimimi
+q4viewed=True
+:3
+
+miku not q5viewed
+toilet "what was your very first message on this server?"
+skibidi messagei
+miku messagei == 'hellawwwwr everyone'
+toilet "CORRECT!! that is a GREAT way to join in on the conversation!.."
+zzz mimimimimi
+zzz mimimimimi
+toilet "... is what i would say to the REAL stelios who typed in that message"
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+toilet "NOW! last question, lets see if you are who you say you are..."
+zzz mimimimimi
+zzz mimimimimi
+
+toilet "remember, if you nail this one, you get to enter The Vault,"
+zzz mimimimimi
+zzz mimimimimi
+toilet "AND you would prove to me that you ARE the real stelios"
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+toilet "ready?"
+zzz mimimimimi
+zzz mimimimimi
+:3
+
+toilet "whats the code to the vault? (i actually dont remember because I am not stelios)"
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+toilet "(it is a 4 digit number)"
+gambling vaultcode 0 9999
+
+miku chance==1
+toilet "[You remember", vaultcode,"is the code to The Vault]"
+:3
+
+skibidi codei
+codei=int(codei)
+miku codei == vaultcode
+won=True
+zzz mimimimimi
+zzz mimimimimi
+
+:3
+:3
+:3
+:3
+:3
+
+chance-=1
+zzz mimimimimi
+zzz mimimimimi
+miku won
+toilet "... so you ARE the real stelios."
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+toilet "well, in that case, go ahead and open The Vault."
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+toilet "[You slowly opened the Vault door...]"
+i=1
+gumi i<=100
+toilet "MERRY CHRISTMAS STELIOS POOKIE ", end=''
+zzz mi
+i+=1
+:3
+:3
+
+hatsunemiku chance>1
+toilet "wrong!!"
+zzz mimimimimi
+zzz mimimimimi
+toilet "hmmmmmmmmm..."
+zzz mimimimimi
+toilet "... sus."
+zzz mimimimimi
+toilet "but ill let you try again anyway"
+zzz mimimimimi
+zzz mimimimimi
+
+miku chance<4
+toilet "[You felt something changing in the Folder before]"
+:3
+:3
+
+hatsunemiku chance==1
+toilet "wow youre REALLY not giving up huh"
+zzz mimimimimi
+zzz mimimimimi
+toilet "this is your last chance, one more error and youre OUT"
+zzz mimimimimi
+zzz mimimimimi
+toilet "lets get at it, *fake stelios*"
+zzz mimimimimi
+zzz mimimimimi
+toilet "[And then, spontaneously, you snapped out of your identity crisis]"
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+:3
+hatsune
+toilet "I KNEW IT"
+zzz mimimimimi
+zzz mimimimimi
+toilet "now get lost!"
+zzz mimimimimi
+zzz mimimimimi
+:3
+
+
+:3
+:3
+hatsunemiku namei.upper=="GUMI"
+zzz mimimimimi
+toilet "no youre not (unless youre a cosplayer, in that case use your actual name)"
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+:3
+hatsunemiku namei.upper=="SHREEL" or namei.upper=="SHERRY" or namei.upper=="LEO" or namei.upper=="STAR" or namei.upper=="MATY" or namei.upper=="MEANWHILE" or namei.upper=="TORI" or namei.upper=="SHMOKEY" or namei.upper=="BERNIE" or namei.upper=="BURN" or namei.upper=="JAMES" or namei.upper=="CRUMP"
+zzz mimimimimi
+toilet "what are you doing here gng </3"
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+:3
+hatsune
+toilet "hey dumbass, i dont know who '", namei,"' is, but youre not stelios, so GET OUT"
+zzz mimimimimi
+zzz mimimimimi
+zzz mimimimimi
+toilet "[You got the: Death!]"
+zzz mimimimimi
+zzz mimimimimi
+:3

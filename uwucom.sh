@@ -14,10 +14,10 @@ if [ $ext != "uwu" ]; then
 error "file extension MUST be '.uwu'"
 
 else
-echo -e "#!/bin/python3\nimport random\nimport time" >> final.py
+echo -e "#!/bin/python3\nimport random\nimport time" > final.py
 
 indent=0
-nlin=$(wc -l < $1)
+nlin=$(( 1 + $(wc -l < $1)))
 
 for i in $(seq $nlin)
 do
@@ -45,7 +45,7 @@ do
 		do
 			echo -n "    " >> final.py
 		done
-		# echo -n "$indent" >> final.py
+		 # echo -n "$indent" >> final.py 	# debug
 
 
 		if [[ $word == 'skibidi' ]]; then
@@ -60,27 +60,43 @@ do
 
 		elif [[ $word == 'zzz' ]]; then
 			snoring=${line#zzz }
-			snores=$(grep -o '$mi' <<< "$snoring" | wc -l)
+			snores=$(echo "$snoring" | grep -o "m" | wc -l)
 			echo "time.sleep(0.2 * $snores)" >> final.py
+			break
+
+		elif [[ $word == 'gambling' ]]; then
+			wholeline=${line#gambling }
+			int1=$(echo "$wholeline" | cut -d ' ' -f 2)
+			int2=$(echo "$wholeline" | cut -d ' ' -f 3)
+			randintname=$(echo "$wholeline" | cut -d ' ' -f 1)
+			echo "$randintname = random.randint($int1, $int2)" >> final.py
 			break
 
 		elif [[ $word == 'miku' ]]; then
 			condition=${line#miku }
 			echo "if ($condition):" >> final.py
+			indent=$((indent + 1))
 			break
 
 		elif [[ $word == 'hatsunemiku' ]]; then
 			condition=${line#hatsunemiku }
 			echo "elif ($condition):" >> final.py
+			indent=$((indent + 1))
 			break
 
 		elif [[ $word == 'hatsune' ]]; then
 			echo "else:" >> final.py
+			indent=$((indent + 1))
 			break
 
 		elif [[ $word == 'gumi' ]]; then
 			condition=${line#gumi }
 			echo "while ($condition):" >> final.py
+			indent=$((indent + 1))
+			break
+
+		
+		elif [[ $word == '#' ]]; then
 			break
 
 		else 
@@ -90,12 +106,16 @@ do
 	done
 done
 
-
-# cat final.py 		# debug
+ cat final.py 		# debug
 echo "--- $1 ---"
+echo -e "# old username: mihalispsarakis // mihalis psarakis\n# password: sigmamegpoid2009\n# join date: 04062026\n# first message: hellawwwwr everyone" > answers.txt
 python3 final.py
-
+echo "--- END ---"
+echo "[Press any key to continue]"
+read anykey
 rm final.py
+rm answers.txt
 fi
+clear
 
 # special thanks to: kely :P

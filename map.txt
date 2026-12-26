@@ -2,6 +2,8 @@ haiii                # begin
 :3                   # end 
 skibidi []	     # input
 toilet []            # output 
+guystalk	     # clear screen
+gambling [] []       # random integer between two integers
 mimi...mimimi	     # sleep ('mi' times * 0.2) seconds
 miku []              # if
 hatsunemiku []       # elif
