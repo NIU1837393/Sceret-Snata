@@ -45,7 +45,7 @@ do
 		do
 			echo -n "    " >> final.py
 		done
-		 # echo -n "$indent" >> final.py 	# debug
+		# echo -n "$indent" >> final.py 	# debug
 
 
 		if [[ $word == 'skibidi' ]]; then
@@ -106,7 +106,7 @@ do
 	done
 done
 
- cat final.py 		# debug
+# cat final.py 		# debug
 echo "--- $1 ---"
 echo -e "# old username: mihalispsarakis // mihalis psarakis\n# password: sigmamegpoid2009\n# join date: 04062026\n# first message: hellawwwwr everyone" > answers.txt
 python3 final.py

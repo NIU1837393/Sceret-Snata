@@ -18,7 +18,7 @@ STELIOSUWU is a custom programming language that i made for you, based on my noo
 
 # look
 i created a file named 'gift.uwu', which contains a preview of what you can do in STELIOSUWU. 
-it is very limited, and the compilation is VERY slow, but it works </3
+it is very limited, and the compilation is VERY slow (gift.uwu takes 3 minutes to compile), but it works </3
 if you wanna create your own programs, you absolutely can. tho if you need any help understanding the code, please tell me uwu
 
 # skibidi
